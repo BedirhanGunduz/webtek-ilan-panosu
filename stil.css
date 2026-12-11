@@ -43,3 +43,17 @@ footer {
   margin-top: 2rem;
   color: var(--ana);
 }
+#ilanlar {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.kart {
+  background: white;
+  border: 1px solid hsl(var(--ton) 30% 80%);
+  border-radius: 8px;
+  padding: 1rem;
+}
