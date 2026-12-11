@@ -1,0 +1,45 @@
+:root {
+  --ton: 16;
+  --ana: hsl(var(--ton) 60% 35%);
+  --arka-plan: #faf7f5;
+  --metin: #222222;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--arka-plan);
+  color: var(--metin);
+  margin: 0;
+  padding: 1rem;
+}
+
+h1,
+h2 {
+  color: var(--ana);
+}
+
+a {
+  color: var(--ana);
+}
+
+nav a {
+  margin-right: 1rem;
+}
+
+button {
+  background: var(--ana);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+form div {
+  margin-bottom: 0.75rem;
+}
+
+footer {
+  margin-top: 2rem;
+  color: var(--ana);
+}
