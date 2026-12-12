@@ -1,6 +1,7 @@
 # Staj ve İş İlanı Panosu
 
 **Ad Soyad:** Bedirhan Gündüz
+
 **Yayın adresi:** https://bedirhangunduz.github.io/webtek-ilan-panosu/
 
 ## Adımlar
@@ -14,8 +15,6 @@
 - **Adım 6:** Alan seçim kutusu ve arama kutusu ekledim, ikisi birlikte ilanları süzüyor.
 - **Adım 7:** Her karta "Listeme ekle / Listemden çıkar" düğmesi koydum. Liste `localStorage`'da `basvuracaklarim` anahtarıyla saklanıyor ve sayfa yenilenince korunuyor.
 - **Adım 8:** Veri getiren kodu `veri.js` modülüne taşıdım, `app.js` bunu `import` ile kullanıyor.
-
-## Yapay zekâ kullanımı
 
 ## Yapay zekâ kullanımı
 
