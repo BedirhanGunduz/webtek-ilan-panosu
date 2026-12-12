@@ -1,11 +1,13 @@
 <!doctype html>
 <html lang="tr">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Staj ve İş İlanı Panosu</title>
   <link rel="stylesheet" href="stil.css">
 </head>
+
 <body>
   <header>
     <h1>Staj ve İş İlanı Panosu</h1>
@@ -18,6 +20,18 @@
   <main>
     <section id="ilanlar-bolumu">
       <h2>İlanlar</h2>
+      <div>
+        <label for="alan">Alan</label>
+        <select id="alan">
+          <option value="">Tüm alanlar</option>
+          <option value="on-yuz">Ön yüz (Frontend)</option>
+          <option value="arka-uc">Arka uç (Backend)</option>
+          <option value="veri">Veri (Data)</option>
+          <option value="sistem">Sistem (Systems)</option>
+        </select>
+        <label for="arama">Ara</label>
+        <input id="arama" type="search" placeholder="Pozisyon veya firma">
+      </div>
       <p id="durum" role="status"></p>
       <ul id="ilanlar"></ul>
     </section>
@@ -38,7 +52,7 @@
         <div>
           <label for="telefon">Cep telefonu</label>
           <input id="telefon" name="telefon" type="tel" pattern="05[0-9]{9}"
-                 title="05 ile başlayan 11 rakam girin (örnek: 05321234567)" required>
+            title="05 ile başlayan 11 rakam girin (örnek: 05321234567)" required>
         </div>
 
         <div>
@@ -49,7 +63,7 @@
         <div>
           <label for="ilgi-alani">İlgilendiğiniz alan</label>
           <select id="ilgi-alani" name="ilgiAlani" required>
-            <option value="">Seçiniz</option>            
+            <option value="">Seçiniz</option>
             <option value="on-yuz">Ön yüz (Frontend)</option>
             <option value="arka-uc">Arka uç (Backend)</option>
             <option value="veri">Veri (Data)</option>
@@ -75,4 +89,5 @@
   <script src="form.js" defer></script>
   <script src="app.js" defer></script>
 </body>
+
 </html>
