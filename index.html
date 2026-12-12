@@ -19,12 +19,7 @@
     <section id="ilanlar-bolumu">
       <h2>İlanlar</h2>
       <p id="durum" role="status"></p>
-      <ul id="ilanlar">
-  <li class="kart">Deneme 1</li>
-  <li class="kart">Deneme 2</li>
-  <li class="kart">Deneme 3</li>
-  <li class="kart">Deneme 4</li>
-</ul>
+      <ul id="ilanlar"></ul>
     </section>
 
     <section id="basvuru-bolumu">
@@ -54,11 +49,11 @@
         <div>
           <label for="ilgi-alani">İlgilendiğiniz alan</label>
           <select id="ilgi-alani" name="ilgiAlani" required>
-            <option value="">Seçiniz</option>
-            <option value="Frontend">Frontend</option>
-            <option value="Backend">Backend</option>
-            <option value="Data">Data</option>
-            <option value="System">System</option>
+            <option value="">Seçiniz</option>            
+            <option value="on-yuz">Ön yüz (Frontend)</option>
+            <option value="arka-uc">Arka uç (Backend)</option>
+            <option value="veri">Veri (Data)</option>
+            <option value="sistem">Sistem (Systems)</option>
           </select>
         </div>
 
@@ -78,5 +73,6 @@
   </footer>
 
   <script src="form.js" defer></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
