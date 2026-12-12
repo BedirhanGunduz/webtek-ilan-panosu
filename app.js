@@ -1,6 +1,8 @@
 // app.js: ilanlar.json dosyasını okur ve ilanları kart olarak sayfaya basar.
 // Sayfayı Live Server ile açın. file:// ile açılan sayfada fetch çalışmaz.
 
+import { ilanlariGetir } from "./veri.js";
+
 const ADRES = "ilanlar.json";
 const $ = (secici) => document.querySelector(secici);
 
@@ -74,12 +76,7 @@ function ciz(liste) {
 async function baslat() {
     durum("yukleniyor", "İlanlar yükleniyor…");
     try {
-        const yanit = await fetch(ADRES);
-
-        if (!yanit.ok) throw new Error("Sunucu yanıtı: " + yanit.status);
-
-        ilanlar = await yanit.json();
-
+        ilanlar = await ilanlariGetir(ADRES);
         filtrele();
     } catch (hata) {
         durum("hata", "İlanlar yüklenemedi: " + hata.message);
@@ -105,20 +102,20 @@ $("#arama").addEventListener("input", filtrele);
 
 // Tek dinleyici: tıklanan düğmenin hangi karta ait olduğunu bulur.
 $("#ilanlar").addEventListener("click", (olay) => {
-  const dugme = olay.target.closest(".basvur");
-  if (!dugme) return;
+    const dugme = olay.target.closest(".basvur");
+    if (!dugme) return;
 
-  const id = Number(dugme.closest(".kart").dataset.id);
+    const id = Number(dugme.closest(".kart").dataset.id);
 
-  if (basvuracaklarim.includes(id)) {
-    basvuracaklarim = basvuracaklarim.filter((x) => x !== id);
-  } else {
-    basvuracaklarim.push(id);
-  }
+    if (basvuracaklarim.includes(id)) {
+        basvuracaklarim = basvuracaklarim.filter((x) => x !== id);
+    } else {
+        basvuracaklarim.push(id);
+    }
 
-  listeyiKaydet();
-  dugme.textContent = dugmeYazisi(id);
-  sayaciGuncelle();
+    listeyiKaydet();
+    dugme.textContent = dugmeYazisi(id);
+    sayaciGuncelle();
 });
 
 sayaciGuncelle();
